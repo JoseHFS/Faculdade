@@ -1,3 +1,5 @@
+Nome || Descrição || Tipo || valores validos || percentual de faltantes
+
 ID || Identificação de cada cliente || Número || Dado pessoal || Restrito
 LIMIT_BAL || Valor do crédito concedido em dólares taiwaneses, incluindo crédito individual, familiar e complementar || Número || Dado pessoal || Confidencial
 SEX || Sexo do cliente (1 = masculino, 2 = feminino) || Categoria || Dado pessoal || Confidencial
