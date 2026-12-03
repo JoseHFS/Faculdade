@@ -1,0 +1,25 @@
+ID || Identificação de cada cliente || Número || Dado pessoal || Restrito
+LIMIT_BAL || Valor do crédito concedido em dólares taiwaneses, incluindo crédito individual, familiar e complementar || Número || Dado pessoal || Confidencial
+SEX || Sexo do cliente (1 = masculino, 2 = feminino) || Categoria || Dado pessoal || Confidencial
+EDUCATION || Nível de escolaridade (1 = pós-graduação, 2 = universidade, 3 = ensino médio, 4 = outros, 5 = desconhecido, 6 = desconhecido) || Categoria || Dado pessoal || Confidencial
+MARRIAGE || Estado civil (1 = casado(a), 2 = solteiro(a), 3 = outros) || Categoria || Dado pessoal || Confidencial
+AGE || Idade do cliente em anos || Número || Dado pessoal || Confidencial
+PAY_0 || Situação do pagamento em setembro de 2005 (-1 = pagamento em dia, 1 = atraso de um mês, 2 = atraso de dois meses, ..., 9 = atraso de nove meses ou mais) || Categoria || Dado pessoal || Restrito
+PAY_2 || Situação do pagamento em agosto de 2005 (mesma escala de PAY_0) || Categoria || Dado pessoal || Restrito
+PAY_3 || Situação do pagamento em julho de 2005 (mesma escala de PAY_0) || Categoria || Dado pessoal || Restrito
+PAY_4 || Situação do pagamento em junho de 2005 (mesma escala de PAY_0) || Categoria || Dado pessoal || Restrito
+PAY_5 || Situação do pagamento em maio de 2005 (mesma escala de PAY_0) || Categoria || Dado pessoal || Restrito
+PAY_6 || Situação do pagamento em abril de 2005 (mesma escala de PAY_0) || Categoria || Dado pessoal || Restrito
+BILL_AMT1 || Valor da fatura em setembro de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+BILL_AMT2 || Valor da fatura em agosto de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+BILL_AMT3 || Valor da fatura em julho de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+BILL_AMT4 || Valor da fatura em junho de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+BILL_AMT5 || Valor da fatura em maio de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+BILL_AMT6 || Valor da fatura em abril de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT1 || Valor do pagamento realizado em setembro de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT2 || Valor do pagamento realizado em agosto de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT3 || Valor do pagamento realizado em julho de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT4 || Valor do pagamento realizado em junho de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT5 || Valor do pagamento realizado em maio de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+PAY_AMT6 || Valor do pagamento realizado em abril de 2005 (em dólares taiwaneses) || Número || Dado pessoal || Restrito
+default.payment.next.month || Indica se o cliente apresentou inadimplência no pagamento do mês seguinte (1 = sim, 0 = não) || Categoria || Dado pessoal || Restrito
