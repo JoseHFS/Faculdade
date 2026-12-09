@@ -1,0 +1,10 @@
+com\example\seguranca\security\JwtService.class
+com\example\seguranca\service\UsuarioService.class
+com\example\seguranca\security\UsuarioDetailsService.class
+com\example\seguranca\SegurancaApplication.class
+com\example\seguranca\model\Perfil.class
+com\example\seguranca\model\Usuario.class
+com\example\seguranca\config\SecurityConfig.class
+com\example\seguranca\controller\UsuarioController.class
+com\example\seguranca\repository\UsuarioRepository.class
+com\example\seguranca\security\JwtAuthenticationFilter.class

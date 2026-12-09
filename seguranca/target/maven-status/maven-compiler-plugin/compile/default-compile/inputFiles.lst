@@ -1,0 +1,17 @@
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\config\AdminInicializador.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\config\SecurityConfig.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\controller\AdminController.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\controller\AuthController.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\controller\GestorController.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\controller\UsuarioController.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\controller\UsuarioPerfilController.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\dto\UsuarioResponse.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\exception\GlobalExceptionHandler.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\model\Perfil.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\model\Usuario.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\repository\UsuarioRepository.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\security\JwtAuthenticationFilter.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\security\JwtService.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\security\UsuarioDetailsService.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\SegurancaApplication.java
+C:\Users\d6684\Desktop\seguranca\src\main\java\com\example\seguranca\service\UsuarioService.java
